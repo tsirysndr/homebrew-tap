@@ -36,6 +36,7 @@ brew install tsirysndr/tap/rockbox
 brew install --formula tsirysndr/tap/rocksky
 brew install tsirysndr/tap/tononkira
 brew install tsirysndr/tap/tunein
+brew install tsirysndr/tap/unkernel
 brew install tsirysndr/tap/superviseur
 
 # Casks
