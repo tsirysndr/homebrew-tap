@@ -1,30 +1,30 @@
 class Rbd < Formula
   desc "Remote block device over TCP or QUIC, served from raw images, S3/R2 buckets or PostgreSQL"
   homepage "https://github.com/tsirysndr/rbd"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/tsirysndr/rbd/releases/download/v#{version}/rbd-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "167ac43a12626c916f646761d585c3e9093cc115797032f838ece80075150751"
+      sha256 "2a1a18394c994c2d7d24f2021e86e6a6af5dfc7ae565acd1ff5133fec081e900"
     end
 
     on_intel do
       url "https://github.com/tsirysndr/rbd/releases/download/v#{version}/rbd-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "e1935138fa844013b0abe8337d7e474ba3f7e01d987f0af8c86f5b6c489b1258"
+      sha256 "b1a5d784b24b4d30f58916281676f2c7427e99e974ffca6f4f6f038e88e8182a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/tsirysndr/rbd/releases/download/v#{version}/rbd-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ed73860d3911201d47934ca5dbcf47fe17788d9a2cbc5acd0e3767759be194e7"
+      sha256 "b724a4e9b2e64a928983d50997d2ae7cb4734c9c95b41f5fbfb938673911ab9c"
     end
 
     on_arm do
       url "https://github.com/tsirysndr/rbd/releases/download/v#{version}/rbd-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6d0a8d15c181c28f91fb6bd28cad8fc5322049a87d5cc221af42ade3b0fc99e1"
+      sha256 "aa14eccca6d3a146587ead830e1bc6c5dd0dcd4657366df0bb3170cae589bcda"
     end
   end
 
