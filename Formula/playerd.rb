@@ -1,5 +1,5 @@
 class Playerd < Formula
-  desc "Rocksky remote player daemon: a headless music player controlled from the web and desktop miniplayers"
+  desc "Headless Rocksky player, driven from the web and desktop miniplayers"
   homepage "https://github.com/tsirysndr/rocksky"
   version "0.4.5"
   license "Apache-2.0"
