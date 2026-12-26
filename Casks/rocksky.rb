@@ -1,9 +1,9 @@
 cask "rocksky" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.2.5"
-  sha256 arm:   "e331cf4587b2593c145c802865435f02a128fa6da5e1897f6da959dbd5c0c481",
-         intel: "340e38e9016c063741823c2dcf03d5a928ee006a484c0832e45306ecf029973f"
+  version "1.2.9"
+  sha256 arm:   "e74356bfb55d36df813acdb5a70e3f592134d0e74c4e8859a703b1986015bc56",
+         intel: "76b293c39cb06ce3b263ed845c9c3dd67cc3fe3be5fa71f1870399a0cd0cdd91"
 
   url "https://github.com/tsirysndr/rocksky/releases/download/desktop-v#{version}/Rocksky_#{version}_#{arch}.dmg"
   name "Rocksky"
