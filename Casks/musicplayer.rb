@@ -1,9 +1,9 @@
 cask "musicplayer" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.4.7"
-  sha256 arm:   "94af0f9a6719f9b60929a864fd2f8bbc4b98528484eb9b5ca55d7540ebf145b9",
-         intel: "633532c88e09d40ed52f55027421789e2cab9bde3a0af5d3ff75760b7f71f7df"
+  version "0.4.8"
+  sha256 arm:   "a5cb1b09c831630d4ff873841ad383e18e4bcbd94c08eb21f9a1f8b46989688d",
+         intel: "5d728244396eb0bc9c61fa76ec2bf65e24428ac6a2f18517f3c1f377565bad95"
 
   url "https://github.com/tsirysndr/music-player/releases/download/v#{version}/music-player-desktop_v#{version}_#{arch}-apple-darwin.tar.gz"
   name "musicplayer"
