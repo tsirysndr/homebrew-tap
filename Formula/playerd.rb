@@ -12,25 +12,25 @@ class Playerd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "7e98bcde43c29555f560388ebdb785a11ce318c786ef60f58d9ed44925c38d95"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-aarch64-apple-darwin.tar.gz"
+      sha256 "fa38ad6df15339e1ade245328c99b4a7668b85b1f7181273d5f05e3513831c73"
     end
 
     on_intel do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "58a0907176373c52cda8641728acb4e7e1ecd1a32c39918fbf59b3c61265dbc9"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-x86_64-apple-darwin.tar.gz"
+      sha256 "57724e300a3a8af5cc8ccd0ef28f65e10a0b3fed986a288d3d837971013b6ce9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8cda3e1c042f9ce1c88f69e5c4af29493f873be30a68555d6caf6fa68ab1cb2a"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bd8883c5000d776c9c22bf248a6682e6df285f0b45fd6f42af20d5605a61a145"
     end
 
     on_arm do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e3c21e4789c50fcbbb119f96dde0216fdd2bdc8bee779dcf30746a8c65eb2c96"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0223239444de227c052107029a1ab748cebc237b1076ce6e4e61eb21456331aa"
     end
   end
 
