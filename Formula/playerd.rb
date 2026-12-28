@@ -1,7 +1,7 @@
 class Playerd < Formula
   desc "Headless Rocksky player, driven from the web and desktop miniplayers"
   homepage "https://github.com/tsirysndr/rocksky"
-  version "0.4.6"
+  version "0.4.8"
   license "Apache-2.0"
 
   livecheck do
@@ -12,25 +12,25 @@ class Playerd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "d1a8307cfdcaeca35e2e8c8de633b7b398e5aeea724e4af53a3f565e5e9a007a"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-aarch64-apple-darwin.tar.gz"
+      sha256 "7e98bcde43c29555f560388ebdb785a11ce318c786ef60f58d9ed44925c38d95"
     end
 
     on_intel do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "1cd08fc7ea25770aa0309c17ee66ff198a7ee75c1aba097820bd3218e7119b6e"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-x86_64-apple-darwin.tar.gz"
+      sha256 "58a0907176373c52cda8641728acb4e7e1ecd1a32c39918fbf59b3c61265dbc9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "64f46cdc38b06cc5c0f4fe2e9f9142bb7ad09a8f05c0365c5cd376be79d58178"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8cda3e1c042f9ce1c88f69e5c4af29493f873be30a68555d6caf6fa68ab1cb2a"
     end
 
     on_arm do
-      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "684609db1fc45b46b9a2a452a2614de60c3392e4acc4ba07ecbdb4629c44f72d"
+      url "https://github.com/tsirysndr/rocksky/releases/download/playerd-#{version}/playerd-#{version}-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e3c21e4789c50fcbbb119f96dde0216fdd2bdc8bee779dcf30746a8c65eb2c96"
     end
   end
 
