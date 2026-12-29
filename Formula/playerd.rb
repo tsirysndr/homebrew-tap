@@ -1,7 +1,7 @@
 class Playerd < Formula
   desc "Headless Rocksky player, driven from the web and desktop miniplayers"
   homepage "https://github.com/tsirysndr/rocksky"
-  version "0.4.9"
+  version "0.5.0"
   license "Apache-2.0"
 
   livecheck do
@@ -13,24 +13,24 @@ class Playerd < Formula
   on_macos do
     on_arm do
       url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "1180a902eac5a8730fe425bf497429097e3eb3ca74f5968d30a8e83513a7f83a"
+      sha256 "de2cd9d35f8249f8218ea6fe0ef52f0bc34d796d47aa28bdad465cb50b493257"
     end
 
     on_intel do
       url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "f046eb37f4e6beb6a8afb611930590b326720b0403ebd1bfdc7b92e19e18ee50"
+      sha256 "4049d840376404ad6b7f29898f01725c86822fc9afbcbbbcabddd2e1e3b0aec3"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f7fbd2406242d40f25cf6df2873d09e77c78f4ecdbf50f18034324426d86d27c"
+      sha256 "0fc915b5f96fc8da1094f931f985c1bfb040ba50430cee782beb0800805d1bad"
     end
 
     on_arm do
       url "https://github.com/tsirysndr/rocksky/releases/download/playerd-v#{version}/playerd-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "be315c64f307be357812e4e2d98988574302e742ade7a9f6ecb84eb30de0b9cf"
+      sha256 "aac1d16452070800bfb55ce37df70aace464f5be75ba56d94516b0ba0e5cc82d"
     end
   end
 
